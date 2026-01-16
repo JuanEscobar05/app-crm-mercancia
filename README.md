@@ -128,6 +128,6 @@ track-x/
 
 ## 📫 Autor
 
-Desarrollado por **Jaime Zapata**  
-Tecnólogo en ADSI - Frontend Developer & Docente de desarrollo de software  
+Desarrollado por **Juan Escobar**  
+Proyecto académico desarrollado durante la carrera de Desarrollo de Software, como parte de las actividades prácticas de la asignatura.
 🚀 ¡Gracias por visitar este proyecto!
